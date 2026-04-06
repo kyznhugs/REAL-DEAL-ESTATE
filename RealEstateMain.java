@@ -43,18 +43,17 @@ public class RealEstateMain {
         typesReferral.add("House");
         typesReferral.add("Land");
 
-        agents[0] = new Agent("Juan", "juan@email.com", "09123456789", 38000, "Main", "Top Seller", typesMain);
-        agents[1] = new Agent("Maria", "maria@email.com", "09234567890", 35000, "Main", "Licensed", typesMain);
-        agents[2] = new Agent("Luis", "luis@email.com", "09321678901", 40000, "Main", "Expert", typesMain);
-        agents[3] = new Agent("Ana", "ana@email.com", "09456789012", 42000, "Main", "Top Performer", typesMain);
-        agents[4] = new Agent("Carlos", "carlos@email.com", "09567890123", 39000, "Main", "Certified", typesMain);
+        agents[0] = new Agent("Ishi", "ishibellsz@gmail.com", "09123456789", 38000, "Main", "Top Seller", typesMain);
+        agents[1] = new Agent("Lay", "laychips@gmail.com", "09234567890", 35000, "Main", "Licensed", typesMain);
+        agents[2] = new Agent("Gwy", "gwylabot@gmail.com", "09321678901", 40000, "Main", "Expert", typesMain);
+        agents[3] = new Agent("Callie", "calliefornia@gmail.com", "09456789012", 42000, "Main", "Top Performer", typesMain);
+        agents[4] = new Agent("Azi", "azim@gmail.com", "09567890123", 39000, "Main", "Certified", typesMain);
 
-        agents[5] = new Agent("Pedro", "pedro@email.com", "09678901234", 20000, "Referral", "Recommender", typesReferral);
-        agents[6] = new Agent("Sofia", "sofia@email.com", "09789012345", 22000, "Referral", "Recommender", typesReferral);
-        agents[7] = new Agent("Miguel", "miguel@email.com", "09890123456", 21000, "Referral", "Recommender", typesReferral);
-        agents[8] = new Agent("Elena", "elena@email.com", "09901234567", 23000, "Referral", "Recommender", typesReferral);
-        agents[9] = new Agent("Rico", "rico@email.com", "09111234567", 25000, "Referral", "Recommender", typesReferral);
-
+        agents[5] = new Agent("Piper", "pickledpipers@gmail.com", "09678901234", 20000, "Referral", "Recommender", typesReferral);
+        agents[6] = new Agent("Alyssa", "asslya.byu@email.com", "09789012345", 22000, "Referral", "Recommender", typesReferral);
+        agents[7] = new Agent("Kimmy", "yuhslay@email.com", "09890123456", 21000, "Referral", "Recommender", typesReferral);
+        agents[8] = new Agent("Margaret", "yorusan@email.com", "09901234567", 23000, "Referral", "Recommender", typesReferral);
+        agents[9] = new Agent("Auggie", "mondragon@email.com", "09111234567", 25000, "Referral", "Recommender", typesReferral);
         Client client = new Client();
         Appointment appt = new Appointment();
         int choice = 0;
